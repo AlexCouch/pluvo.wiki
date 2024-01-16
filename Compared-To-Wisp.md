@@ -177,10 +177,7 @@ pub fn main(){
   logger.default_config
   |> logger.with_config
 
-  let jwt_mw =
-  jwt.new("secret")
-  |> jwt.on_error(on_error) //on_error would be a handle to a function that can act as a fallback route
-  |> jwt.with_config
+  let jwt_mw = jwt.new("secret")
 
   let router = 
   pluv
