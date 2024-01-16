@@ -82,7 +82,7 @@ pub fn handler(ctx: Context) -> Response(ResponseData) {
 A simple hello world example is much smaller and simpler.
 
 ### Path Parameters
-Route paths can also have ids in them, with which the route handlers can use via the `context` module.
+Route paths can also have parameters in them, with which the route handlers can use via the `context` module.
 ```gleam
 //app.gleam
 import routes/index
