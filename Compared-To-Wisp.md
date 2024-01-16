@@ -1,4 +1,4 @@
-# Pluvo Compared to Others
+# Pluvo Compared to Wisp
 Pluvo is not the first web framework in gleam, however, it is the first to be as feature rich, high level, and productive as it is. Wisp is too simple and requires a lot of boilerplate to get started. Handlers have to apply their own middleware, and users can only register one handler and do the routing themselves. Take a look [here](https://github.com/gleam-wisp/wisp/tree/main/examples/0-hello-world).
 
 Pluvo doesn't do that. Pluvo instead removes the boilerplate so you can get to the point and just focus on the business logic yourself. **Pluvo is designed with productivity in mind**.
